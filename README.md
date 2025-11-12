@@ -1,4 +1,6 @@
-# n8n Workflow Automation Platform
+<h1 align="center">
+  n8n Workflow Automation Platform
+</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
